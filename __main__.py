@@ -190,7 +190,7 @@ ip route 0.0.0.0  0.0.0.0 {gateway}
 !
 authorized-manager ip-source 10.0.9.40 255.255.255.248
 authorized-manager ip-source 10.0.9.60
-authorized-manager ip-source 10.79.0.60
+authorized-manager ip-source 10.{region_num}.0.60
 !
 set ip http disable
 no feature telnet
